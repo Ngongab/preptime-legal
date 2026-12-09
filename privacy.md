@@ -6,7 +6,7 @@ permalink: /privacy
 
 # Privacy Policy
 
-**Last updated:** 21 September 2026
+**Last updated:** 9 December 2026
 
 This Privacy Policy describes how **Prep Time** ("we", "us", or "the app") collects, uses, and protects your information when you use the Prep Time mobile application.
 
@@ -46,7 +46,16 @@ We use your information to:
 
 We do not sell your personal data. We do not show third-party ads.
 
-## 4. Service providers
+## 4. AI marking of written answers
+
+Some questions ask you to write a short answer instead of choosing an option. When you tap **Submit for marking** on one of these, your answer is sent to our server, which asks **Google's Gemini model** (through the Gemini API) to mark it against the official marking scheme for that question.
+
+- **What is sent to Google:** the question, its marking scheme, and the answer you typed (up to 2,000 characters). We do not send your name, email address, account ID or anything else that identifies you.
+- **What we keep:** the mark and feedback are stored on our server with a one-way fingerprint (a hash) of the answer, so the same answer to the same question can be marked straight away next time without asking Gemini again. This stored result is not linked to your account. We also count how many answers you have had marked each day, to apply the free daily limit. That count is deleted with your account.
+- **Accuracy:** AI marking can make mistakes. Check its feedback against the marking scheme shown in the app.
+- **Your choice:** an answer is only sent when you tap **Submit for marking**. Multiple-choice questions are marked in the app and are never sent to an AI model.
+
+## 5. Service providers
 
 We use the following providers to run Prep Time. Each handles data under their own privacy terms:
 
@@ -54,21 +63,22 @@ We use the following providers to run Prep Time. Each handles data under their o
 |---|---|
 | Supabase | Account database, authentication, file storage, server functions |
 | Google Firebase | Crash reporting, push notifications, app integrity |
+| Google Gemini API | Marking written answers (see section 4) |
 | Google Sign-In | Optional sign-in method |
 | RevenueCat | Subscription management |
 | Google Play / Apple App Store | Payment processing for Prep Time Pro |
 
-## 5. Children's privacy
+## 6. Children's privacy
 
 Prep Time is intended for secondary school students aged **13 and older**. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us information, please email us and we will delete it.
 
-## 6. Data retention
+## 7. Data retention
 
 We keep your account data for as long as your account is active. You can delete your account at any time from **Settings → Delete account**. This immediately and permanently removes your profile, study history and progress. It cannot be undone.
 
 Crash reports are retained by Firebase Crashlytics for up to 90 days. Anonymised, aggregated statistics that cannot identify you may be retained longer for product improvement.
 
-## 7. Your rights
+## 8. Your rights
 
 You can:
 
@@ -77,19 +87,19 @@ You can:
 - Opt out of push notifications in your device settings.
 - Revoke Google Sign-In access from your Google account dashboard.
 
-## 8. Security
+## 9. Security
 
 We use HTTPS for all network requests, store secrets server-side, and rely on Supabase and Firebase for production-grade infrastructure. No system is 100% secure — please use a strong password and keep your device updated.
 
-## 9. International transfers
+## 10. International transfers
 
 Your data may be processed on servers outside Zambia (typically the European Union or United States) by our service providers. They are bound by their own data-protection commitments.
 
-## 10. Changes to this policy
+## 11. Changes to this policy
 
-We may update this policy from time to time — for example, if we introduce new features such as AI-assisted study tools. The "Last updated" date at the top reflects the most recent change. Continued use of the app after a change means you accept the updated policy.
+We may update this policy from time to time, for example when we add new features. The "Last updated" date at the top reflects the most recent change. Continued use of the app after a change means you accept the updated policy.
 
-## 11. Contact
+## 12. Contact
 
 Questions, concerns, or requests:
 
