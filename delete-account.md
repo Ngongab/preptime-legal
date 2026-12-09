@@ -42,7 +42,7 @@ Account deletion is processed **immediately** upon confirmation. All personal da
 
 ## Need help?
 
-If you are unable to access the app or need assistance deleting your account, contact us at **zedindiehacker@gmail.com**. Please include the email address associated with your account so we can verify your identity and process the request.
+If you are unable to access the app or need assistance deleting your account, contact us at **newtownstudiozm@gmail.com**. Please include the email address associated with your account so we can verify your identity and process the request.
 
 ---
 

@@ -15,4 +15,4 @@ Exam preparation for Zambian secondary school students. Practise real ECZ and GC
 
 ## Support
 
-For help or to report an issue, email **bwalyangonga@gmail.com**.
+For help or to report an issue, email **newtownstudiozm@gmail.com**.

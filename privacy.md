@@ -14,7 +14,7 @@ By using Prep Time you agree to this Policy. If you do not agree, please do not 
 
 ## 1. Who we are
 
-Prep Time is operated by Zed Indie Hacker ("the developer"), based in Zambia. You can contact us at **zedindiehacker@gmail.com**.
+Prep Time is operated by Zed Indie Hacker ("the developer"), based in Zambia. You can contact us at **newtownstudiozm@gmail.com**.
 
 ## 2. Information we collect
 
@@ -94,4 +94,4 @@ We may update this policy from time to time — for example, if we introduce new
 Questions, concerns, or requests:
 
 **Zed Indie Hacker**
-Email: zedindiehacker@gmail.com
+Email: newtownstudiozm@gmail.com
